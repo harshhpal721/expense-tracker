@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>My expense book</h1>
+    <p class="total">Total spent: <strong id="total">0.00</strong></p>
+
+    <form id="form">
+      <input id="title" placeholder="What did you buy?" aria-label="Item" maxlength="40" required>
+      <input id="amount" type="number" min="0.01" step="0.01" placeholder="Amount" aria-label="Amount" required>
+      <select id="category" aria-label="Category">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Study</option>
+        <option>Other</option>
+      </select>
+      <button type="submit">Add expense</button>
+    </form>
+
+    <label>Show
+      <select id="filter">
+        <option>All</option>
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Study</option>
+        <option>Other</option>
+      </select>
+    </label>
+
+    <ul id="list"></ul>
+    <p id="empty">No expenses here yet. Add one above.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
